@@ -1,0 +1,57 @@
+.contact-section {
+  background: var(--surface);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.contact-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  text-decoration: none;
+  color: var(--text);
+  transition: border-color 0.25s, transform 0.25s, background 0.25s;
+}
+
+.contact-item:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-3px);
+  background: var(--card-hover);
+}
+
+.contact-item__icon {
+  font-size: 1.6rem;
+  flex-shrink: 0;
+}
+
+.contact-item__label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.68rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.25rem;
+}
+
+.contact-item__value {
+  font-size: 0.88rem;
+  word-break: break-all;
+  line-height: 1.4;
+}
+
+@media (max-width: 640px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+  .contact-item {
+    padding: 1.2rem;
+  }
+}
